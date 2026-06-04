@@ -3,13 +3,24 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Blog | Armored Vehicle Designer</title>
+    <title>Game | Armored Vehicle Designer</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+    <script>
+        function setShot(src) {
+            document.getElementById("main-shot").src = src;
+        }
+    </script>
+    
     <!-- page header -->
-    <img class="header-logo" src="image.jpg" alt="Logo">
+    <div class="hero-wrapper">
+    <img class="hero" src="assets/hero_capsule2.png" alt="Hero">
+    <img class="header-logo" src="assets/lib_logo2.png" alt="Logo">
+    </div>
+    
+    
     <nav class="nav">
         <a href="/" class="nav-item">Game</a>
         <a href="/blog/" class="nav-item">Blog</a>
@@ -24,6 +35,26 @@
             <p>Armored Vehicle Designer is a CAD-like vehicle builder game. Your goal is to design various vehicles and use them in different scenarious. </p>
             
             <p>Tweak ammo, guns, engines, transmissions and other components to meet your requirements. Shape your armor in a fully freeform way.</p>
+            
+            <!-- screenshots -->
+            <img id="main-shot" src="assets/screenshot1.png">
+
+            <div class="thumbnail-bar">
+                <img class="thumbnail" src="assets/screenshot1.png" onclick="setShot(this.src)">
+                <img class="thumbnail" src="assets/screenshot2.png" onclick="setShot(this.src)">
+                <img class="thumbnail" src="assets/screenshot3.png" onclick="setShot(this.src)">
+                <img class="thumbnail" src="assets/screenshot4.png" onclick="setShot(this.src)">
+                <img class="thumbnail" src="assets/screenshot5.png" onclick="setShot(this.src)">
+                <img class="thumbnail" src="assets/screenshot6.png" onclick="setShot(this.src)">
+                <img class="thumbnail" src="assets/screenshot7.png" onclick="setShot(this.src)">
+                <img class="thumbnail" src="assets/screenshot8.png" onclick="setShot(this.src)">
+            </div>  
+            
+            <p>The game is currently in alpha version. You can play the open playtest version on steam.</p>
+            
+            <!-- links -->
+            <img class="link-image" src="assets/wishlist.png">
+            <img class="link-image" src="assets/join_discord.png">
             
         </div>
     </section>  
