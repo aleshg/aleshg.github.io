@@ -1,0 +1,30 @@
+Category,Feature,Status
+Vehicle Design Tools,Ability to move armor points after placement,Planned
+Vehicle Design Tools,Armor cutouts,Planned
+Vehicle Design Tools,Hide armor while placing internal components,Planned
+Vehicle Design Tools,Multiple selections,Planned
+Vehicle Design Tools,Connection Tool,Planned
+
+
+Vehicle Design Parts,Curved armor,Planned
+Vehicle Design Parts,Fuel tanks,Planned
+Vehicle Design Parts,Exhausts,Planned
+Vehicle Design Parts,Radiators,Planned
+Vehicle Design Parts,Batteries,Planned
+Vehicle Design Parts,Air intakes,Planned
+Vehicle Design Parts,Ammunition storage,Planned
+Vehicle Design Parts,Rotators/Hinges,Planned
+Vehicle Design Parts,Vision ports,Planned
+Vehicle Design Parts,Scopes,Planned
+
+Simulation,Penetration Mechanics,In Progress
+Simulation,Crew injuries,Planned
+Simulation,Fire propagation,Planned
+Simulation,Explosions,Planned
+
+Game Modes,Campaign,Planned
+
+Community,Website,In Progress
+Community,Community based translations,In Progress
+Community,Steam Workshop support,Planned
+Community,Custom parts/model import,Planned
