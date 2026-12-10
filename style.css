@@ -9,7 +9,6 @@
 
     --text: #e8e0d0;
     --text-muted: #b7ae9f;
-    --title: #eef600;
 }
 
 * {
@@ -27,33 +26,6 @@ body {
     line-height: 1.5;
 }
 
-/* Header */
-
-.hero-wrapper {
-    position: relative;
-    width: min(1200px, 100%);
-    margin: 0 auto 12px auto;
-}
-
-.hero {
-    width: 100%;
-    height: clamp(100px, 12vw, 180px);
-    object-fit: cover;
-    display: block;
-}
-
-/* overlay logo aligned to container */
-.header-logo {
-    position: absolute;
-    top: 10px;
-    left: 10px;
-
-    height: clamp(50px, 8vw, 100px);
-    width: auto;
-
-    z-index: 10;
-}
-
 .link-image {
     display: inline-block;
 
@@ -64,57 +36,6 @@ body {
 
     margin-right: 8px;
     margin-bottom: 12px;
-}
-
-/* Navigation */
-
-.nav {
-    display: flex;
-    gap: 8px;
-    flex-wrap: wrap;
-
-    width: min(1200px, 100%);
-    margin: 0 auto 12px auto;
-    padding: 6px;
-
-    background: linear-gradient(
-        to bottom,
-        #514c45,
-        #3a3733
-    );
-
-    border-style: solid;
-    border-width: 1px;
-    border-color:
-        #746d65
-        #1d1b19
-        #1d1b19
-        #746d65;
-
-    border-radius: 3px;
-
-    box-shadow:
-        inset 0 1px 0 rgba(255,255,255,0.08),
-        inset 0 -1px 0 rgba(0,0,0,0.5);
-}
-
-.nav-item {
-    color: var(--text);
-    text-decoration: none;
-
-    padding: 6px 12px;
-
-    border: 1px solid transparent;
-}
-
-.nav-item:hover {
-    background: rgba(255,255,255,0.05);
-
-    border-color:
-        #7a736a
-        #24211f
-        #24211f
-        #7a736a;
 }
 
 /* Main panel */
@@ -157,11 +78,14 @@ body {
     );
 
     border-bottom: 1px solid #1b1918;
+}
 
-    color: var(--title);
-    font-weight: bold;
+.title-logo {
+    display: block;
+    margin: 0 auto;
 
-    text-shadow: 0 1px 0 #000;
+    height: clamp(60px, 10vw, 130px);
+    width: auto;
 }
 
 .panel-content {
@@ -173,66 +97,6 @@ body {
             #2c2a28,
             #252422
         );
-}
-
-/* Blog entries */
-
-.blog-item {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-
-    margin-bottom: 8px;
-    padding: 8px;
-
-    text-decoration: none;
-    color: inherit;
-
-    background: rgba(255,255,255,0.02);
-
-    border-style: solid;
-    border-width: 1px;
-
-    border-color:
-        #68625b
-        #22201e
-        #22201e
-        #68625b;
-}
-
-.blog-item:hover {
-    background: rgba(255,255,255,0.07);
-}
-
-.blog-item:last-child {
-    margin-bottom: 0;
-}
-
-.blog-thumb {
-    width: 64px;
-    height: 64px;
-
-    object-fit: cover;
-    flex-shrink: 0;
-
-    border: 1px solid #181716;
-}
-
-.blog-text {
-    display: flex;
-    flex-direction: column;
-}
-
-.blog-title {
-    font-weight: bold;
-    color: var(--title);
-
-    margin-bottom: 4px;
-}
-
-.blog-subtitle {
-    color: var(--text-muted);
-    font-size: 0.9em;
 }
 
 /* Screenshots */
@@ -258,84 +122,4 @@ body {
     flex-shrink: 0;
 
     cursor: pointer;
-}
-
-/* Roadmap */
-
-.roadmap-category {
-    margin-bottom: 18px;
-}
-
-.roadmap-category:last-child {
-    margin-bottom: 0;
-}
-
-.roadmap-category-title {
-    margin-bottom: 6px;
-
-    color: var(--title);
-    font-weight: bold;
-    font-size: 1.1rem;
-}
-
-.roadmap-item {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 12px;
-
-    padding: 8px;
-    margin-bottom: 4px;
-
-    background: rgba(255,255,255,0.03);
-
-    border-style: solid;
-    border-width: 1px;
-
-    border-color:
-        #68625b
-        #22201e
-        #22201e
-        #68625b;
-}
-
-.roadmap-feature {
-    color: var(--text);
-}
-
-.roadmap-status {
-    font-size: 0.9em;
-    font-weight: bold;
-    white-space: nowrap;
-}
-
-.roadmap-status-done {
-    color: #7cd67c;
-}
-
-.roadmap-status-in-progress {
-    color: #f0d76a;
-}
-
-.roadmap-status-planned {
-    color: #9ab9ff;
-}
-
-/* Mobile */
-
-@media (max-width: 700px) {
-    .roadmap-item {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .blog-item {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .blog-thumb {
-        width: 100%;
-        height: auto;
-    }
 }
